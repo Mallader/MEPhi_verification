@@ -1,0 +1,21 @@
+/work/
+/sim/results/
+/transcript
+/vsim.wlf
+/vsim_stacktrace.vstf
+/Тестовое задание Лаба.pdf
+
+xcelium.d/
+cov_work/
+*.log
+*.history
+*.ucd
+*.ucdb
+coverage.txt
+
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tar.xz
