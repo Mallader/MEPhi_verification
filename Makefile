@@ -36,17 +36,20 @@ IMC_MERGE := merge $(TESTS) -out $(COVERAGE_RUN) -overwrite;
 endif
 
 .PHONY: test smoke regression prepare coverage $(RUNS)
-test: coverage
-	awk -f sim/check_uvm.awk $(foreach name,$(TESTS),"$(RESULTS)/$(name).log")
-
+test: CHECK_TESTS := $(TESTS)
 smoke: CHECK_TESTS := $(BASE_TEST)
 regression: CHECK_TESTS := $(ALL_TESTS)
-smoke regression: prepare
+test smoke regression: prepare
 	@status=0; \
 	for name in $(CHECK_TESTS); do \
 		printf 'Running %s\n' "$$name"; \
 		if $(call run_test,$$name); then \
-			awk -f sim/check_uvm.awk "$(RESULTS)/$$name.log" || status=1; \
+			if awk -f sim/check_uvm.awk "$(RESULTS)/$$name.log"; then \
+				printf '%s: PASS\n' "$$name"; \
+			else \
+				printf '%s: FAIL\n' "$$name"; \
+				status=1; \
+			fi; \
 		else \
 			code=$$?; \
 			printf 'Simulation failed for %s (exit %s). See %s\n' \
@@ -56,13 +59,12 @@ smoke regression: prepare
 	done; \
 	exit "$$status"
 
-prepare:
-	@cat -- "$(TB_SOURCES)" >/dev/null
+prepare: $(TB_SOURCES)
 	mkdir -p "$(RESULTS)"
 	@printf 'Results: %s\n' "$(RESULTS)"
 
 define run_test
-sh sim/xrun-with-system-ld.sh -64bit -uvm -uvmhome "$(X_UVMHOME)" -sv -timescale 1ns/1ps -top tb_top \
+xrun -64bit -uvm -uvmhome "$(X_UVMHOME)" -sv -timescale 1ns/1ps -top tb_top \
 		+incdir+. +incdir+tb "$(TB_SOURCES)" -xmlibdirname "$(RESULTS)/xcelium.d" -logfile "$(RESULTS)/$(1).log" \
 		-svseed $(SEED) +UVM_TESTNAME=$(1) -coverage u -covworkdir "$(RESULTS)/cov_work" \
 		-covtest $(1) -covoverwrite
