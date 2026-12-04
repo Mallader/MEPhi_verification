@@ -1,15 +1,25 @@
 TEST ?=
+RTL ?= fixed
 
-BASE_TEST := comparator_base_test
-ALL_TESTS := $(BASE_TEST) comparator_relations_test comparator_reset_test \
+ifeq ($(RTL),fixed)
+RTL_SOURCE := rtl/data_comparator.sv
+else ifeq ($(RTL),original)
+RTL_SOURCE := rtl/data_comparator_original.sv
+RTL_DEFINE := +define+COMPARATOR_ORIGINAL_RTL
+else
+$(error Unknown RTL '$(RTL)'. Choose fixed or original)
+endif
+
+SMOKE_TEST := comparator_smoke_test
+ALL_TESTS := $(SMOKE_TEST) comparator_relations_test comparator_reset_test \
              comparator_request_spacing_test
 TESTS := $(ALL_TESTS)
 ifneq ($(strip $(TEST)),)
 ifneq ($(words $(TEST)),1)
 $(error TEST must name one test)
 endif
-ifeq ($(filter $(TESTS),$(TEST)),)
-$(error Unknown TEST '$(TEST)'. Choose one of $(TESTS))
+ifeq ($(filter $(ALL_TESTS),$(TEST)),)
+$(error Unknown TEST '$(TEST)'. Choose one of $(ALL_TESTS))
 endif
 TESTS := $(strip $(TEST))
 endif
@@ -37,9 +47,9 @@ endif
 
 .PHONY: test smoke regression prepare coverage $(RUNS)
 test: CHECK_TESTS := $(TESTS)
-smoke: CHECK_TESTS := $(BASE_TEST)
+smoke: CHECK_TESTS := $(SMOKE_TEST)
 regression: CHECK_TESTS := $(ALL_TESTS)
-test smoke regression: prepare
+test smoke regression: prepare sim/check_uvm.awk
 	@status=0; \
 	for name in $(CHECK_TESTS); do \
 		printf 'Running %s\n' "$$name"; \
@@ -59,13 +69,15 @@ test smoke regression: prepare
 	done; \
 	exit "$$status"
 
-prepare: $(TB_SOURCES)
+prepare: $(TB_SOURCES) $(RTL_SOURCE)
 	mkdir -p "$(RESULTS)"
 	@printf 'Results: %s\n' "$(RESULTS)"
 
 define run_test
-xrun -64bit -uvm -uvmhome "$(X_UVMHOME)" -sv -timescale 1ns/1ps -top tb_top \
-		+incdir+. +incdir+tb "$(TB_SOURCES)" -xmlibdirname "$(RESULTS)/xcelium.d" -logfile "$(RESULTS)/$(1).log" \
+rm -f -- "$(RESULTS)/$(1).log" && \
+	xrun -64bit -uvm -uvmhome "$(X_UVMHOME)" -sv -timescale 1ns/1ps -top tb_top \
+		$(RTL_DEFINE) +incdir+. +incdir+tb "$(TB_SOURCES)" \
+		-xmlibdirname "$(RESULTS)/xcelium.d" -logfile "$(RESULTS)/$(1).log" \
 		-svseed $(SEED) +UVM_TESTNAME=$(1) -coverage u -covworkdir "$(RESULTS)/cov_work" \
 		-covtest $(1) -covoverwrite
 endef
@@ -74,6 +86,7 @@ $(RUNS): run-%: prepare
 	$(call run_test,$*)
 
 coverage: $(RUNS)
+	rm -f -- "$(RESULTS)/coverage.txt"
 	cd "$(RESULTS)" && imc -batch -execcmd "if {[catch {\
 		$(IMC_MERGE) \
 		load -run $(COVERAGE_RUN); \

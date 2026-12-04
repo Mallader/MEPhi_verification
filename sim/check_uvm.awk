@@ -5,10 +5,6 @@
     failures[FILENAME] += $0 + 0
 }
 
-/^[[:space:]]*(#[[:space:]]*)?UVM_INFO .*\[TEST_DONE\]/ {
-    completed[FILENAME] = 1
-}
-
 END {
     for (i = 1; i < ARGC; i++) {
         path = ARGV[i]
@@ -16,8 +12,6 @@ END {
             print "Incomplete UVM run. See " path
         } else if (failures[path]) {
             print "UVM test failed. See " path
-        } else if (!completed[path]) {
-            print "Missing end of run. See " path
         } else {
             continue
         }

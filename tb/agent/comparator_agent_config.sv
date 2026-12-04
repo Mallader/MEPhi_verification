@@ -14,6 +14,6 @@ endclass
 
 function comparator_agent_config::new(string name = "comparator_agent_config");
   super.new(name);
-endfunction: new
+endfunction
 
 `endif // ! INC_COMPARATOR_AGENT_CONFIG

@@ -9,7 +9,7 @@ module tb_top;
   import comparator_pkg::*;
 
   logic clk = 1'b0;
-  always #5ns clk = ~clk;
+  always #5ns clk <= ~clk;
 
   comparator_if cmp_if(.clk(clk));
 

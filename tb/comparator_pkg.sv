@@ -1,29 +1,33 @@
 `ifndef INC_COMPARATOR_PKG
 `define INC_COMPARATOR_PKG
 
+`include "uvm_macros.svh"
+
 package comparator_pkg;
+  timeunit 1ns;
+  timeprecision 1ps;
+
   import uvm_pkg::*;
-  `include "uvm_macros.svh"
+  import comparator_typedefs_pkg::*;
 
-  localparam int unsigned RESPONSE_LATENCY = 7;
-
-  `include "agent/comparator_item.svh"
-  `include "agent/comparator_agent_config.svh"
-  `include "agent/comparator_driver.svh"
-  `include "agent/comparator_monitor.svh"
-  `include "agent/comparator_agent.svh"
-  `include "env/comparator_scoreboard.svh"
-  `include "env/comparator_coverage.svh"
-  `include "env/comparator_env.svh"
-  `include "sequences/comparator_base_sequence.svh"
-  `include "sequences/comparator_initial_reset_sequence.svh"
-  `include "sequences/comparator_relations_sequence.svh"
-  `include "sequences/comparator_reset_sequence.svh"
-  `include "sequences/comparator_request_spacing_sequence.svh"
-  `include "tests/comparator_base_test.svh"
-  `include "tests/comparator_relations_test.svh"
-  `include "tests/comparator_reset_test.svh"
-  `include "tests/comparator_request_spacing_test.svh"
+  `include "agent/comparator_item.sv"
+  `include "agent/comparator_sample_item.sv"
+  `include "agent/comparator_agent_config.sv"
+  `include "agent/comparator_driver.sv"
+  `include "agent/comparator_monitor.sv"
+  `include "agent/comparator_agent.sv"
+  `include "env/comparator_scoreboard.sv"
+  `include "env/comparator_coverage.sv"
+  `include "env/comparator_env.sv"
+  `include "sequences/comparator_base_sequence.sv"
+  `include "sequences/comparator_relations_sequence.sv"
+  `include "sequences/comparator_reset_sequence.sv"
+  `include "sequences/comparator_request_spacing_sequence.sv"
+  `include "tests/comparator_base_test.sv"
+  `include "tests/comparator_smoke_test.sv"
+  `include "tests/comparator_relations_test.sv"
+  `include "tests/comparator_reset_test.sv"
+  `include "tests/comparator_request_spacing_test.sv"
 endpackage
 
 `endif // ! INC_COMPARATOR_PKG

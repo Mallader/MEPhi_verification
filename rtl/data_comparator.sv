@@ -33,9 +33,7 @@ module data_comparator(
     if (!rst_n) begin
       valid_pipe <= '0;
     end else begin
-      if (valid_i) begin
-        valid_pipe[0] <= 1'b1;
-      end
+      valid_pipe[0] <= valid_i;
       valid_pipe[7:1] <= valid_pipe[6:0];
     end
   end
