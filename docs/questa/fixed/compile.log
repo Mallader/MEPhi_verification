@@ -1,0 +1,17 @@
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+Start time: 14:53:30 on Dec 04,2026
+vlog -sv -L mtiUvm "+incdir+C:\questasim64_2024.1\verilog_src\uvm-1.1d\src" "+incdir+C:\Documents\my_projects\MEPhi_verification_personal" "+incdir+C:\Documents\my_projects\MEPhi_verification_personal/tb" -l compile.log C:\Documents\my_projects\MEPhi_verification_personal/tb/comparator_tb_sources.sv 
+-- Compiling module data_comparator
+-- Compiling package comparator_tb_sources_sv_unit
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Compiling interface comparator_if
+-- Compiling package comparator_typedefs_pkg
+-- Compiling package comparator_pkg
+-- Importing package comparator_typedefs_pkg
+-- Compiling module tb_top
+-- Importing package comparator_pkg
+
+Top level modules:
+	tb_top
+End time: 14:53:31 on Dec 04,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0

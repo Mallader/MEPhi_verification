@@ -19,3 +19,6 @@ coverage.txt
 *.tgz
 *.tar.bz2
 *.tar.xz
+
+!/docs/questa/*/*.log
+!/docs/questa/*/coverage.txt

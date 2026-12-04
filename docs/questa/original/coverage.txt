@@ -1,0 +1,364 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /comparator_pkg
+=== Design Unit: work.comparator_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      3        na        na   100.00%
+        Coverpoints/Crosses          8        na        na        na
+            Covergroup Bins         32        32         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /comparator_pkg/comparator_coverage/operands_cg 
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    20         20          -                      
+    missing/total bins:                                     0         20          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint comparison                             100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin less                                           42          1          -    Covered              
+        bin equal                                          59          1          -    Covered              
+        bin greater                                        52          1          -    Covered              
+    Coverpoint operand_a                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin minimum                                         3          1          -    Covered              
+        bin interior                                      147          1          -    Covered              
+        bin maximum                                         3          1          -    Covered              
+    Coverpoint operand_b                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin minimum                                         3          1          -    Covered              
+        bin interior                                      147          1          -    Covered              
+        bin maximum                                         3          1          -    Covered              
+    Cross comparison_by_operands                      100.00%        100          -    Covered              
+        covered/total bins:                                11         11          -                      
+        missing/total bins:                                 0         11          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <greater,maximum,interior>                  1          1          -    Covered              
+            bin <greater,maximum,minimum>                   1          1          -    Covered              
+            bin <greater,interior,interior>                49          1          -    Covered              
+            bin <greater,interior,minimum>                  1          1          -    Covered              
+            bin <equal,maximum,maximum>                     1          1          -    Covered              
+            bin <equal,interior,interior>                  57          1          -    Covered              
+            bin <equal,minimum,minimum>                     1          1          -    Covered              
+            bin <less,interior,maximum>                     1          1          -    Covered              
+            bin <less,minimum,maximum>                      1          1          -    Covered              
+            bin <less,interior,interior>                   39          1          -    Covered              
+            bin <less,minimum,interior>                     1          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin impossible_equal                     0                     -    ZERO                 
+            ignore_bin impossible_greater                   0                     -    ZERO                 
+            ignore_bin impossible_less                      0                     -    ZERO                 
+ Covergroup instance \/comparator_pkg::comparator_coverage::operands_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    20         20          -                      
+    missing/total bins:                                     0         20          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint comparison                             100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin less                                           42          1          -    Covered              
+        bin equal                                          59          1          -    Covered              
+        bin greater                                        52          1          -    Covered              
+    Coverpoint operand_a                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin minimum                                         3          1          -    Covered              
+        bin interior                                      147          1          -    Covered              
+        bin maximum                                         3          1          -    Covered              
+    Coverpoint operand_b                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin minimum                                         3          1          -    Covered              
+        bin interior                                      147          1          -    Covered              
+        bin maximum                                         3          1          -    Covered              
+    Cross comparison_by_operands                      100.00%        100          -    Covered              
+        covered/total bins:                                11         11          -                      
+        missing/total bins:                                 0         11          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <greater,maximum,interior>                  1          1          -    Covered              
+            bin <greater,maximum,minimum>                   1          1          -    Covered              
+            bin <greater,interior,interior>                49          1          -    Covered              
+            bin <greater,interior,minimum>                  1          1          -    Covered              
+            bin <equal,maximum,maximum>                     1          1          -    Covered              
+            bin <equal,interior,interior>                  57          1          -    Covered              
+            bin <equal,minimum,minimum>                     1          1          -    Covered              
+            bin <less,interior,maximum>                     1          1          -    Covered              
+            bin <less,minimum,maximum>                      1          1          -    Covered              
+            bin <less,interior,interior>                   39          1          -    Covered              
+            bin <less,minimum,interior>                     1          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin impossible_equal                     0                     -    ZERO                 
+            ignore_bin impossible_greater                   0                     -    ZERO                 
+            ignore_bin impossible_less                      0                     -    ZERO                 
+ TYPE /comparator_pkg/comparator_coverage/traffic_cg 
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint request_pattern                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_request                                  8          1          -    Covered              
+        bin back_to_back                                  141          1          -    Covered              
+        bin short_pause                                     1          1          -    Covered              
+        bin long_pause                                      4          1          -    Covered              
+ Covergroup instance \/comparator_pkg::comparator_coverage::traffic_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint request_pattern                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_request                                  8          1          -    Covered              
+        bin back_to_back                                  141          1          -    Covered              
+        bin short_pause                                     1          1          -    Covered              
+        bin long_pause                                      4          1          -    Covered              
+ TYPE /comparator_pkg/comparator_coverage/reset_cg    100.00%        100          -    Covered              
+    covered/total bins:                                     8          8          -                      
+    missing/total bins:                                     0          8          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint pending_responses                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin one                                             2          1          -    Covered              
+        bin multiple                                        2          1          -    Covered              
+    Coverpoint reset_timing                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin before_response                                 2          1          -    Covered              
+        bin on_response                                     2          1          -    Covered              
+    Cross pending_by_timing                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <multiple,on_response>                      1          1          -    Covered              
+            bin <one,on_response>                           1          1          -    Covered              
+            bin <multiple,before_response>                  1          1          -    Covered              
+            bin <one,before_response>                       1          1          -    Covered              
+ Covergroup instance \/comparator_pkg::comparator_coverage::reset_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     8          8          -                      
+    missing/total bins:                                     0          8          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint pending_responses                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin one                                             2          1          -    Covered              
+        bin multiple                                        2          1          -    Covered              
+    Coverpoint reset_timing                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin before_response                                 2          1          -    Covered              
+        bin on_response                                     2          1          -    Covered              
+    Cross pending_by_timing                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <multiple,on_response>                      1          1          -    Covered              
+            bin <one,on_response>                           1          1          -    Covered              
+            bin <multiple,before_response>                  1          1          -    Covered              
+            bin <one,before_response>                       1          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /comparator_pkg/comparator_coverage/operands_cg 
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    20         20          -                      
+    missing/total bins:                                     0         20          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint comparison                             100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin less                                           42          1          -    Covered              
+        bin equal                                          59          1          -    Covered              
+        bin greater                                        52          1          -    Covered              
+    Coverpoint operand_a                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin minimum                                         3          1          -    Covered              
+        bin interior                                      147          1          -    Covered              
+        bin maximum                                         3          1          -    Covered              
+    Coverpoint operand_b                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin minimum                                         3          1          -    Covered              
+        bin interior                                      147          1          -    Covered              
+        bin maximum                                         3          1          -    Covered              
+    Cross comparison_by_operands                      100.00%        100          -    Covered              
+        covered/total bins:                                11         11          -                      
+        missing/total bins:                                 0         11          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <greater,maximum,interior>                  1          1          -    Covered              
+            bin <greater,maximum,minimum>                   1          1          -    Covered              
+            bin <greater,interior,interior>                49          1          -    Covered              
+            bin <greater,interior,minimum>                  1          1          -    Covered              
+            bin <equal,maximum,maximum>                     1          1          -    Covered              
+            bin <equal,interior,interior>                  57          1          -    Covered              
+            bin <equal,minimum,minimum>                     1          1          -    Covered              
+            bin <less,interior,maximum>                     1          1          -    Covered              
+            bin <less,minimum,maximum>                      1          1          -    Covered              
+            bin <less,interior,interior>                   39          1          -    Covered              
+            bin <less,minimum,interior>                     1          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin impossible_equal                     0                     -    ZERO                 
+            ignore_bin impossible_greater                   0                     -    ZERO                 
+            ignore_bin impossible_less                      0                     -    ZERO                 
+ Covergroup instance \/comparator_pkg::comparator_coverage::operands_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    20         20          -                      
+    missing/total bins:                                     0         20          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint comparison                             100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin less                                           42          1          -    Covered              
+        bin equal                                          59          1          -    Covered              
+        bin greater                                        52          1          -    Covered              
+    Coverpoint operand_a                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin minimum                                         3          1          -    Covered              
+        bin interior                                      147          1          -    Covered              
+        bin maximum                                         3          1          -    Covered              
+    Coverpoint operand_b                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin minimum                                         3          1          -    Covered              
+        bin interior                                      147          1          -    Covered              
+        bin maximum                                         3          1          -    Covered              
+    Cross comparison_by_operands                      100.00%        100          -    Covered              
+        covered/total bins:                                11         11          -                      
+        missing/total bins:                                 0         11          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <greater,maximum,interior>                  1          1          -    Covered              
+            bin <greater,maximum,minimum>                   1          1          -    Covered              
+            bin <greater,interior,interior>                49          1          -    Covered              
+            bin <greater,interior,minimum>                  1          1          -    Covered              
+            bin <equal,maximum,maximum>                     1          1          -    Covered              
+            bin <equal,interior,interior>                  57          1          -    Covered              
+            bin <equal,minimum,minimum>                     1          1          -    Covered              
+            bin <less,interior,maximum>                     1          1          -    Covered              
+            bin <less,minimum,maximum>                      1          1          -    Covered              
+            bin <less,interior,interior>                   39          1          -    Covered              
+            bin <less,minimum,interior>                     1          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin impossible_equal                     0                     -    ZERO                 
+            ignore_bin impossible_greater                   0                     -    ZERO                 
+            ignore_bin impossible_less                      0                     -    ZERO                 
+ TYPE /comparator_pkg/comparator_coverage/traffic_cg 
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint request_pattern                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_request                                  8          1          -    Covered              
+        bin back_to_back                                  141          1          -    Covered              
+        bin short_pause                                     1          1          -    Covered              
+        bin long_pause                                      4          1          -    Covered              
+ Covergroup instance \/comparator_pkg::comparator_coverage::traffic_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint request_pattern                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_request                                  8          1          -    Covered              
+        bin back_to_back                                  141          1          -    Covered              
+        bin short_pause                                     1          1          -    Covered              
+        bin long_pause                                      4          1          -    Covered              
+ TYPE /comparator_pkg/comparator_coverage/reset_cg    100.00%        100          -    Covered              
+    covered/total bins:                                     8          8          -                      
+    missing/total bins:                                     0          8          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint pending_responses                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin one                                             2          1          -    Covered              
+        bin multiple                                        2          1          -    Covered              
+    Coverpoint reset_timing                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin before_response                                 2          1          -    Covered              
+        bin on_response                                     2          1          -    Covered              
+    Cross pending_by_timing                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <multiple,on_response>                      1          1          -    Covered              
+            bin <one,on_response>                           1          1          -    Covered              
+            bin <multiple,before_response>                  1          1          -    Covered              
+            bin <one,before_response>                       1          1          -    Covered              
+ Covergroup instance \/comparator_pkg::comparator_coverage::reset_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                     8          8          -                      
+    missing/total bins:                                     0          8          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint pending_responses                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin one                                             2          1          -    Covered              
+        bin multiple                                        2          1          -    Covered              
+    Coverpoint reset_timing                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin before_response                                 2          1          -    Covered              
+        bin on_response                                     2          1          -    Covered              
+    Cross pending_by_timing                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <multiple,on_response>                      1          1          -    Covered              
+            bin <one,on_response>                           1          1          -    Covered              
+            bin <multiple,before_response>                  1          1          -    Covered              
+            bin <one,before_response>                       1          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 3
+
+Total Coverage By Instance (filtered view): 100.00%
+
