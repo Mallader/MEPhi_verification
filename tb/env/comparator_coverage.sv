@@ -157,3 +157,4 @@ function void comparator_coverage::sample_operands(logic [9:0] a, logic [9:0] b)
 endfunction
 
 `endif // ! INC_COMPARATOR_COVERAGE
+

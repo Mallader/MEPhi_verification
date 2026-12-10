@@ -47,3 +47,4 @@ function void comparator_agent::connect_phase(uvm_phase phase);
 endfunction
 
 `endif // ! INC_COMPARATOR_AGENT
+

@@ -44,3 +44,4 @@ module data_comparator(
 endmodule
 
 `endif // ! INC_DATA_COMPARATOR
+

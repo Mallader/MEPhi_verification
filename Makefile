@@ -96,3 +96,4 @@ coverage: $(RUNS)
 		printf 'IMC did not create a nonempty report at %s\n' "$(RESULTS)/coverage.txt" >&2; \
 		exit 1; \
 	}
+

@@ -82,3 +82,4 @@ function void comparator_scoreboard::report_phase(uvm_phase phase);
 endfunction
 
 `endif // ! INC_COMPARATOR_SCOREBOARD
+

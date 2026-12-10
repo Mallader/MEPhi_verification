@@ -44,3 +44,4 @@ task comparator_monitor::run_phase(uvm_phase phase);
 endtask
 
 `endif // ! INC_COMPARATOR_MONITOR
+

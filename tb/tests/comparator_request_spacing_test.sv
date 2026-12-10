@@ -18,3 +18,4 @@ task comparator_request_spacing_test::main_phase(uvm_phase phase);
 endtask
 
 `endif // ! INC_COMPARATOR_REQUEST_SPACING_TEST
+

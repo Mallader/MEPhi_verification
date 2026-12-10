@@ -2,6 +2,7 @@
 `define INC_COMPARATOR_BASE_TEST
 
 class comparator_base_test extends uvm_test;
+  comparator_agent_config cfg;
   comparator_env env;
 
   extern function new(string name, uvm_component parent);
@@ -18,8 +19,6 @@ function void comparator_base_test::configure_agent(comparator_agent_config cfg)
 endfunction
 
 function void comparator_base_test::build_phase(uvm_phase phase);
-  comparator_agent_config cfg;
-
   super.build_phase(phase);
   cfg = comparator_agent_config::type_id::create({get_full_name(), ".agent_cfg"});
   if (!uvm_config_db#(virtual comparator_if)::get(this, "", "vif", cfg.vif)) begin
@@ -44,3 +43,4 @@ task comparator_base_test::run_comparator_sequence(uvm_phase phase, comparator_b
 endtask
 
 `endif // ! INC_COMPARATOR_BASE_TEST
+

@@ -7,3 +7,4 @@
 `include "tb/comparator_typedefs_pkg.sv"
 `include "tb/comparator_pkg.sv"
 `include "tb/tb_top.sv"
+

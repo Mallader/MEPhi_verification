@@ -9,14 +9,7 @@ class comparator_sample_item extends uvm_sequence_item;
   logic       out_o;
   logic       valid_o;
 
-  `uvm_object_utils_begin(comparator_sample_item)
-    `uvm_field_int(rst_n,   UVM_DEFAULT)
-    `uvm_field_int(inp_a_i, UVM_DEFAULT)
-    `uvm_field_int(inp_b_i, UVM_DEFAULT)
-    `uvm_field_int(valid_i, UVM_DEFAULT)
-    `uvm_field_int(out_o,   UVM_DEFAULT)
-    `uvm_field_int(valid_o, UVM_DEFAULT)
-  `uvm_object_utils_end
+  `uvm_object_utils(comparator_sample_item)
 
   extern function new(string name = "comparator_sample_item");
   extern virtual function string convert2string();
@@ -32,3 +25,4 @@ function string comparator_sample_item::convert2string();
 endfunction
 
 `endif // ! INC_COMPARATOR_SAMPLE_ITEM
+

@@ -25,3 +25,4 @@ interface comparator_if(input logic clk);
 endinterface
 
 `endif // ! INC_COMPARATOR_IF
+

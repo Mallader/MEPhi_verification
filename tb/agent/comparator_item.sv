@@ -8,12 +8,7 @@ class comparator_item extends uvm_sequence_item;
   rand logic [9:0] inp_b_i;
   logic            valid_i;
 
-  `uvm_object_utils_begin(comparator_item)
-    `uvm_field_int(rst_n,   UVM_DEFAULT)
-    `uvm_field_int(inp_a_i, UVM_DEFAULT)
-    `uvm_field_int(inp_b_i, UVM_DEFAULT)
-    `uvm_field_int(valid_i, UVM_DEFAULT)
-  `uvm_object_utils_end
+  `uvm_object_utils(comparator_item)
 
   extern function new(string name = "comparator_item");
   extern virtual function string convert2string();
@@ -28,3 +23,4 @@ function string comparator_item::convert2string();
 endfunction
 
 `endif // ! INC_COMPARATOR_ITEM
+

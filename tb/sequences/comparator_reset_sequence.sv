@@ -35,3 +35,4 @@ task comparator_reset_sequence::run_stimulus();
 endtask
 
 `endif // ! INC_COMPARATOR_RESET_SEQUENCE
+

@@ -15,3 +15,4 @@ package comparator_typedefs_pkg;
 endpackage
 
 `endif // ! INC_COMPARATOR_TYPEDEFS_PKG
+

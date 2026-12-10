@@ -18,3 +18,4 @@ task comparator_reset_test::main_phase(uvm_phase phase);
 endtask
 
 `endif // ! INC_COMPARATOR_RESET_TEST
+

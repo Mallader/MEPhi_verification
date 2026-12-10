@@ -76,3 +76,4 @@ task comparator_base_sequence::idle_cycles(int unsigned count);
 endtask
 
 `endif // ! INC_COMPARATOR_BASE_SEQUENCE
+

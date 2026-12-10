@@ -25,3 +25,4 @@ task comparator_request_spacing_sequence::run_stimulus();
 endtask
 
 `endif // ! INC_COMPARATOR_REQUEST_SPACING_SEQUENCE
+

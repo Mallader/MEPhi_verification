@@ -32,3 +32,4 @@ task comparator_relations_sequence::run_stimulus();
 endtask
 
 `endif // ! INC_COMPARATOR_RELATIONS_SEQUENCE
+
